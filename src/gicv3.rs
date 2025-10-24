@@ -145,8 +145,9 @@ impl GicV3 {
             for i in 0..987 {
                 addr_of_mut!((*self.gicd).irouter[i]).write_volatile(mpidr);
             }
+        }
 
-            /*
+        fn init_cpu(&mut self) {
             // init gicr
             let mut waker = addr_of!((*self.gicr).waker).read_volatile();
             waker -= Waker::PROCESSOR_SLEEP;
@@ -176,7 +177,6 @@ impl GicV3 {
             write_sysreg!(icc_pmr_el1, 0xff);
             write_sysreg!(icc_igrpen1_el1, 1);
             write_sysreg!(icc_ctlr_el1, 1);
-            */
         }
     }
 
