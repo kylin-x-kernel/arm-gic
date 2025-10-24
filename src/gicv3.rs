@@ -146,8 +146,11 @@ impl GicV3 {
                 addr_of_mut!((*self.gicd).irouter[i]).write_volatile(mpidr);
             }
         }
+    }
 
-        fn init_cpu(&mut self) {
+    /// Initialises the CPU interface of the GIC for the current core.
+    pub fn init_cpu(&mut self) {
+        unsafe {
             // init gicr
             let mut waker = addr_of!((*self.gicr).waker).read_volatile();
             waker -= Waker::PROCESSOR_SLEEP;
