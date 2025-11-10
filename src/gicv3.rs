@@ -1,6 +1,10 @@
-// Copyright 2023 The arm-gic Authors.
-// This project is dual-licensed under Apache 2.0 and MIT terms.
-// See LICENSE-APACHE and LICENSE-MIT for details.
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2023 The arm-gic Authors.
+// Copyright (C) 2025 Weikang Guo <guoweikang.kernel@gmail.com>
+// Copyright (C) 2025 KylinSoft Co., Ltd. <https://www.kylinos.cn/>
+// See LICENSE for license details.
+// 
+// This file has been modified by KylinSoft on 2025.
 
 //! Driver for the Arm Generic Interrupt Controller version 3 (or 4).
 
