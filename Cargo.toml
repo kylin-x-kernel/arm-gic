@@ -13,7 +13,10 @@
 edition = "2021"
 name = "arm-gic"
 version = "0.1.0"
-authors = ["Weikang Guo <guoweikang.kernel@gmail.com>"]
+authors = [
+    "Weikang Guo <guoweikang.kernel@gmail.com>", 
+    "KylinSoft Co., Ltd. <https://www.kylinos.cn/>"
+    ]
 description = "A driver for the Arm Generic Interrupt Controller version 3 or 4."
 readme = "README.md"
 keywords = [
@@ -28,7 +31,7 @@ categories = [
     "no-std",
     "hardware-support",
 ]
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 repository = "https://github.com/kylin-x-kernel/arm-gic.git"
 
 [dependencies.bitflags]
